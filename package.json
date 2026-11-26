@@ -7,6 +7,10 @@
 		".": {
 			"import": "./lib/index.js",
 			"types": "./lib/index.d.ts"
+		},
+		"./core": {
+			"import": "./lib/core.jsindex.js",
+			"types": "./lib/core.d.ts"
 		}
 	},
 	"files": [
