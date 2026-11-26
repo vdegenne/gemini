@@ -1,6 +1,6 @@
 {
 	"name": "@vdegenne/gemini",
-	"version": "0.1.14",
+	"version": "0.1.15",
 	"description": "",
 	"type": "module",
 	"exports": {
@@ -9,7 +9,7 @@
 			"types": "./lib/index.d.ts"
 		},
 		"./core": {
-			"import": "./lib/core.jsindex.js",
+			"import": "./lib/core.js",
 			"types": "./lib/core.d.ts"
 		}
 	},
